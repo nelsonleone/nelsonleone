@@ -240,7 +240,7 @@ Event discovery platform where users can search, filter, and browse events acros
 
 [Visit Site](https://www.qavtix.com)
 
-![QavTix Website](<img width="1914" height="839" alt="image" src="https://github.com/user-attachments/assets/dd2ee791-2d33-4d7f-a5d4-b6838d17ef0c" />)
+![QavTix Website](https://github.com/user-attachments/assets/dd2ee791-2d33-4d7f-a5d4-b6838d17ef0c)
 
 </div>
 
@@ -263,7 +263,7 @@ Dedicated portal for attendees to manage bookings, view purchased tickets, sell 
 
 [Visit App](https://attendee.qavtix.com)
 
-![QavTix Attendee](<img width="1920" height="827" alt="image" src="https://github.com/user-attachments/assets/d747a46c-1888-497b-b506-07acb3209294" />)
+![QavTix Attendee](https://github.com/user-attachments/assets/d747a46c-1888-497b-b506-07acb3209294)
 
 </div>
 
