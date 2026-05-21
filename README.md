@@ -212,13 +212,107 @@ Key features include:
 
 **Frontend Developer** | *Jan 2026 – Present* | Remote (Contract)
 
-Crafting the company's minimum viable product with sophisticated feature integration, guaranteeing an impeccable final delivery.
-
-**Key Achievements: (coming soon)**
-- 
+Singlehandedly built the entire MVP frontend across four interconnected platforms for **QavTix** — a full-featured event ticketing and management ecosystem serving organizers, attendees, and administrators across Nigeria.
 
 **Company:** [qavdev.com](http://www.qavdev.com)
 
+#### QavTix — Event Ticketing & Management Ecosystem
+
+QavTix is a multi-platform event ecosystem that makes it effortless to discover, book, host, and manage events across Nigeria — from concerts and festivals to business summits and sports events.
+
+<table>
+<tr>
+<td width="50%" style="vertical-align: top">
+
+<div class="p-5 border border-blue-200 rounded-lg bg-blue-50">
+
+### **QavTix Website** *(Public)*
+
+Event discovery platform where users can search, filter, and browse events across Nigeria by category, location, date, and price.
+
+**Key Features:**
+- Event search & filtering (category, location, date, price)
+- Featured events & top destinations
+- Ticket purchasing flow
+- Responsive for all devices
+
+**Tech Stack:** Next.js, TypeScript, TailwindCSS, REST API
+
+[Visit Site](https://www.qavtix.com)
+
+![QavTix Website](<img width="1914" height="839" alt="image" src="https://github.com/user-attachments/assets/dd2ee791-2d33-4d7f-a5d4-b6838d17ef0c" />)
+
+</div>
+
+</td>
+<td width="50%" style="vertical-align: top">
+
+<div class="p-5 border border-purple-200 rounded-lg bg-purple-50">
+
+### **QavTix Attendee App**
+
+Dedicated portal for attendees to manage bookings, view purchased tickets, sell tickets, and track upcoming events.
+
+**Key Features:**
+- Ticket management dashboard
+- Ticket resale functionality
+- Booking history & confirmations
+- Secure authentication flow
+
+**Tech Stack:** Next.js, TypeScript, TailwindCSS, REST API
+
+[Visit App](https://attendee.qavtix.com)
+
+![QavTix Attendee](<img width="1920" height="827" alt="image" src="https://github.com/user-attachments/assets/d747a46c-1888-497b-b506-07acb3209294" />)
+
+</div>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" style="vertical-align: top">
+
+<div class="p-5 border border-green-200 rounded-lg bg-green-50">
+
+### **QavTix Host App**
+
+Event creation and management portal for organizers to create events, set ticket tiers, track sales, and manage attendees.
+
+**Key Features:**
+- Multi-step event creation wizard
+- Ticket tier configuration
+- Real-time sales dashboard
+- Attendee management
+
+**Tech Stack:** Next.js, TypeScript, TailwindCSS, REST API
+
+[Visit App](https://host.qavtix.com)
+
+</div>
+
+</td>
+<td width="50%" style="vertical-align: top">
+
+<div class="p-5 border border-orange-200 rounded-lg bg-orange-50">
+
+### **QavTix Admin Dashboard**
+
+Internal operations panel for the QavTix team to oversee the entire platform — users, events, transactions, and system health.
+
+**Key Features:**
+- Platform-wide event & user oversight
+- Transaction monitoring
+- Content moderation tools
+- Analytics & reporting
+
+**Tech Stack:** Next.js, TypeScript, TailwindCSS, REST API
+
+</div>
+
+</td>
+</tr>
+</table>
 ---
 
 ## Personal Projects
