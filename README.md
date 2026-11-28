@@ -381,7 +381,7 @@ Computer Science department portal (group project).
 
 **Tech Stack:** Next.js, Supabase, Redux, Zod
 
-[Live](https://csc-infonest-group5.vercel.app/) | [Source](https://github.com/nelsonleone/CSCInfoNest/)
+[Live](https://csc-info-nest.vercel.app/) | [Source](https://github.com/nelsonleone/CSCInfoNest/)
 
 </div>
 
