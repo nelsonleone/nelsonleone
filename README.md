@@ -344,7 +344,7 @@ Secure cargo transport and storage platform.
 
 **Tech Stack:** Next.js, React, TailwindCSS, Express And Node Server
 
-[Live](https://cargonest.vercel.app/)
+[Live](https://cargonesthq.com/)
 
 </div>
 
@@ -362,7 +362,7 @@ Interactive billing app for businesses.
 
 **Tech Stack:** Next.js, React, TypeScript
 
-[Live](https://bill-blitz-nelsonleone.vercel.app/) | [Source](https://github.com/nelsonleone/bill-blitz/)
+[Live](https://bill-blitz-nelsonf2e.vercel.app/) | [Source](https://github.com/nelsonleone/bill-blitz/)
 
 </div>
 
